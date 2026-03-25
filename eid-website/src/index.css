@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'LetterFont';
+  src: url('fonts/English 157 BT.ttf') format('truetype');
+}
